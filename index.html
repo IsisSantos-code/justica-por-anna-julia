@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Justiça por Anna Júlia</title>
-<meta name="description" content="Em memória de Anna Júlia, João Pessoa (PB). Acolhimento e orientação para vítimas de violência sexual e canal sigiloso de relatos.">
+<meta name="description" content="Em memória de Anna Júlia, João Pessoa (PB). Memória, acolhimento e busca por esclarecimentos e justiça.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -107,7 +107,7 @@ footer .wrap,footer>p,footer>.big{position:relative;z-index:1}
 .timeline .when{display:block;font-size:.86rem;line-height:24px;font-weight:700;color:var(--plum);margin-bottom:4px}
 .timeline li p{font-size:.94rem;line-height:1.75;color:var(--body);margin:0 0 12px}
 .timeline li p:last-child{margin-bottom:0}
-.timeline-context{margin:8px 0 0 36px;padding:22px;background:var(--blush);border-radius:12px;font-size:.94rem;line-height:1.75;color:var(--body)}
+.timeline-context{margin:8px 0 0;padding:22px;width:100%;background:var(--blush);border-radius:12px;font-size:.94rem;line-height:1.75;color:var(--body)}
 .timeline-context h3{font-family:var(--serif);font-size:1.18rem;line-height:1.35;color:var(--ink);margin:0 0 10px}
 .timeline-context h3:not(:first-child){margin-top:22px}
 .timeline-context p+p{margin-top:12px}
@@ -141,35 +141,8 @@ footer .wrap,footer>p,footer>.big{position:relative;z-index:1}
 .step .n{width:34px;height:34px;border-radius:10px;background:var(--lilac);color:var(--plum);display:grid;place-items:center;font-weight:600;font-size:.9rem;margin-bottom:16px}
 .step p{font-size:.94rem}
 
-/* relato */
-.report-card{background:linear-gradient(150deg,#55307a,var(--plum) 55%,#3f2059);color:#e9def1;border-radius:20px;box-shadow:0 20px 50px rgba(79,42,110,.22);padding:56px;display:grid;grid-template-columns:1.05fr .95fr;gap:56px}
-.report-card h2,.report-card strong{color:#fff}
-.report-card h2 em{color:var(--rose-soft)}
-.report-card .eyebrow{color:var(--rose-soft)}
-.tips{list-style:none;font-size:.94rem;margin-top:26px}
-.report-form{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:24px;display:grid;gap:16px}
-.report-form label{display:grid;gap:6px;font-size:.88rem;font-weight:600;color:#fff}
-.report-form label span{font-weight:400;color:#cdbcdb;font-size:.8rem}
-.report-form input[type=text],.report-form textarea{width:100%;font:400 .95rem var(--sans);color:var(--ink);background:#fff;border:1px solid transparent;border-radius:10px;padding:12px 14px;resize:vertical}
-.report-form input:focus,.report-form textarea:focus{outline:none;border-color:var(--rose-soft);box-shadow:0 0 0 3px rgba(234,194,211,.4)}
-.report-form .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.report-form .check{display:flex;gap:10px;align-items:flex-start;font-weight:400;color:#e9def1;font-size:.88rem}
-.report-form .check input{margin-top:4px;accent-color:var(--rose)}
-.btn-light{background:#fff;color:var(--plum);justify-content:center}
-.btn-light:hover{background:var(--blush)}
-.btn-light[disabled]{opacity:.6;cursor:wait}
-.form-msg{font-size:.9rem;min-height:1.2em;color:#fff}
-.hp{position:absolute;left:-9999px}
-.tips li{padding:16px 0;border-top:1px solid rgba(255,255,255,.16)}
-.tips li:first-child{border-top:0;padding-top:4px}
-.report-card a{color:var(--rose-soft)}
-
-/* apoio + imprensa */
-.support{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px}
-.press{list-style:none;border-top:1px solid var(--line)}
-.press a{display:flex;justify-content:space-between;gap:16px;padding:15px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:.97rem}
-.press a:hover{color:var(--plum)}
-.press span{color:var(--muted);font-size:.86rem;white-space:nowrap}
+/* apoio */
+.support{display:grid;grid-template-columns:1fr;gap:32px}
 
 /* canais */
 .phones{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}
@@ -193,11 +166,9 @@ footer p{font-size:.9rem;max-width:560px;margin:0 auto}
   .pillars{grid-template-columns:1fr}
   .events,.ev-tips{grid-template-columns:1fr}
   header nav{display:none}
-  .paths,.pillars,.steps,.mem-grid,.support,.report-card{grid-template-columns:1fr}
+  .paths,.pillars,.steps,.mem-grid,.support{grid-template-columns:1fr}
   .mem-grid,.support{gap:44px}
-  .report-card{padding:34px 24px;gap:30px;border-radius:22px}
   .phones{grid-template-columns:1fr}
-  .report-form .row2{grid-template-columns:1fr}
   section{padding:68px 0}
   .hero{padding:64px 0 52px}
 }
@@ -264,6 +235,8 @@ main,footer,.help-bar{position:relative;z-index:1}
 .share-copy input{flex:1;min-width:0;font:400 .85rem var(--sans);color:var(--body);background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:0 12px}
 .share-native{width:100%;justify-content:center;margin-top:10px}
 .share-note{font-size:.8rem;color:var(--muted);margin-top:10px}
+  .support-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:20px}
+  .support-actions .whatsapp-group,.support-actions .instagram-profile{margin:0}
   .whatsapp-group{display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:11px 16px;border-radius:999px;background:#25D366;color:#fff;text-decoration:none;font-weight:700;box-shadow:0 5px 16px rgba(37,211,102,.18);transition:transform .2s,filter .2s}
   .whatsapp-group:hover{transform:translateY(-2px);filter:brightness(.96)}
   .whatsapp-group svg{width:23px;height:23px;flex:none}
@@ -374,16 +347,10 @@ main,footer,.help-bar{position:relative;z-index:1}
         <p>Você não está sozinha. Veja como se cuidar e quais são seus direitos.</p>
         <div class="go">Ver orientações →</div>
       </a>
-      <a class="path" href="#relato">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H5.2L4 17.2z"/><path d="M8 9h8M8 12h5"/></svg></div>
-        <h3>Sei de algo sobre o caso</h3>
-        <p>Envie um relato à família com sigilo, sem criar conta e sem se identificar.</p>
-        <div class="go">Enviar relato →</div>
-      </a>
       <a class="path" href="#apoiar">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.3 3-5 6-5s5.4 1.7 6 5"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.2M18 15c1.6.6 2.7 2.4 3 5"/></svg></div>
         <h3>Quero apoiar a família</h3>
-        <p>Compartilhe com cuidado e acompanhe o caso pela imprensa.</p>
+        <p>Compartilhe com cuidado e acompanhe as novidades por esta página.</p>
         <div class="go">Como apoiar →</div>
       </a>
     </div>
@@ -412,12 +379,12 @@ main,footer,.help-bar{position:relative;z-index:1}
       <ol class="timeline">
         <li>
           <span class="when">22 de novembro de 2026 — Registro da ocorrência e exames no IML</span>
-          <p>Ao voltar para casa em uma corrida por aplicativo, Anna Júlia sofreu violência sexual. No mesmo dia, compareceu à Delegacia Especializada de Atendimento à Mulher para registrar a ocorrência e realizou os exames de corpo de delito no Instituto Médico Legal (IML).</p>
+          <p>Anna Júlia relatou ter sofrido violência sexual ao voltar para casa em uma corrida por aplicativo. No mesmo dia, compareceu à Delegacia Especializada de Atendimento à Mulher para registrar a ocorrência e realizou os exames de corpo de delito no Instituto Médico Legal (IML).</p>
           <p>Durante esse atendimento, permaneceu na chamada Sala Lilás, espaço destinado ao acolhimento de mulheres vítimas de violência. Entretanto, segundo o relato da família, não recebeu o acolhimento psicológico que esperava encontrar naquele ambiente.</p>
           <p>Paralelamente, os familiares reuniram informações, imagens e dados relacionados à corrida e entregaram esse material à Polícia Civil para contribuir com a investigação e com o andamento do inquérito.</p>
         </li>
         <li>
-          <span class="when">25 de novembro de 2026 — Novo depoimento e revitimização</span>
+          <span class="when">25 de novembro de 2026 — Novo depoimento na delegacia</span>
           <p>Três dias depois, Anna Júlia foi novamente chamada à Delegacia Especializada de Atendimento à Mulher — Norte (DEAM Zona Norte). Na ocasião, precisou relatar mais uma vez os acontecimentos traumáticos. Seus familiares também foram ouvidos para prestar testemunho.</p>
           <p>Durante o atendimento, seu pai informou às autoridades sobre a condição de saúde preexistente de Anna Júlia e sobre as particularidades de seu quadro clínico. Ainda assim, segundo o relato da família, foi exigido que ela indicasse com precisão o local onde os fatos haviam ocorrido.</p>
           <p>A família aponta esse procedimento como um episódio de revitimização — situação em que a vítima é submetida a abordagens ou procedimentos que a fazem reviver a violência, sem a proteção e o acolhimento necessários.</p>
@@ -427,20 +394,23 @@ main,footer,.help-bar{position:relative;z-index:1}
           <span class="when">6 de dezembro de 2026 — A morte de Anna Júlia</span>
           <p>No dia seguinte à alta hospitalar, Anna Júlia faleceu, aos 19 anos.</p>
           <p>A família questiona a condução dos procedimentos, a ausência de acolhimento adequado e a exposição de Anna Júlia a situações que, em sua avaliação, agravaram seu sofrimento e sua condição de saúde.</p>
-          <p><strong>Anna Júlia foi morta pelo Estado.</strong> Essa é a denúncia e a responsabilização que sua família reivindica: o Estado, que deveria protegê-la, acolhê-la e garantir seus direitos, também precisa responder pelos procedimentos adotados e por suas possíveis consequências.</p>
-          <p>Enquanto a família enfrenta uma perda irreparável e busca respostas, o motorista envolvido nos fatos permanece em liberdade. A família segue cobrando investigação, esclarecimentos e justiça.</p>
+          <p>A família entende que o Estado falhou no dever de proteger e acolher Anna Júlia e pede que o atendimento que ela recebeu seja apurado. O Estado, que deveria protegê-la, acolhê-la e garantir seus direitos, precisa responder pelos procedimentos adotados e por suas possíveis consequências.</p>
+          <p>A família enfrenta uma perda irreparável e segue pedindo investigação, esclarecimentos e justiça.</p>
+        </li>
+
+        <li class="end">
+          <span class="when">9 de dezembro de 2026 — Situação do caso</span>
+          <div class="timeline-context case-status"><p><strong>O caso não está encerrado e nada foi decidido.</strong> A Polícia Civil terminou a parte dela em 9 de dezembro de 2026 e informou que, no entendimento dela, não houve crime. Essa conclusão não é uma decisão final. O inquérito saiu da Polícia, foi enviado à Justiça e agora será analisado pelo Ministério Público, que pode pedir novas investigações, levar o caso adiante ou pedir o arquivamento. Se houver arquivamento, a família ainda pode pedir a revisão. A família acompanha tudo por meio de advogado e aguarda acesso integral ao inquérito.</p></div>
         </li>
       </ol>
       <div class="timeline-context">
         <h3>Sobre a condição de saúde de Anna Júlia</h3>
-        <p>Anna Júlia possuía uma condição de saúde preexistente, que incluía episódios de crises epilépticas. Como acontece em diferentes condições crônicas, seu quadro apresentava períodos de maior estabilidade e outros de descompensação.</p>
-        <p>No período anterior aos acontecimentos, segundo as informações da família, a doença estava em uma fase controlada. Após a violência sofrida e os episódios de intenso estresse emocional vivenciados durante os procedimentos posteriores, houve uma piora significativa de seu estado clínico.</p>
+        <p>Anna Júlia tinha uma condição de saúde que exigia cuidados, e o pai informou isso à delegacia. Depois da denúncia e dos procedimentos que se seguiram, a família percebeu uma piora importante no estado dela. Ter uma doença não retira de ninguém o direito à proteção, ao acolhimento e à dignidade, nem afasta a necessidade de apuração.</p>
         
-        <p>Ter uma doença preexistente não retira de ninguém o direito à proteção, ao acolhimento e à dignidade. Uma condição de saúde não pode ser utilizada para minimizar a violência sofrida, desconsiderar o sofrimento da vítima ou afastar a necessidade de apuração das responsabilidades.</p>
         <h3>A dignidade da vítima também precisa ser respeitada</h3>
-        <p>A Lei nº 14.245/2021, conhecida como <strong>Lei Mariana Ferrer</strong>, reforça a proteção da dignidade das vítimas de violência, estabelecendo medidas para evitar atos atentatórios à sua integridade e exposição indevida durante procedimentos judiciais.</p>
+        <p>Quem procura a polícia para denunciar violência sexual tem direito a um atendimento que respeite sua dignidade.</p>
         <p>O atendimento a uma vítima traumatizada deve ser conduzido com responsabilidade, respeito e cuidado, evitando abordagens que produzam sofrimento desnecessário ou a façam reviver a violência sem a devida proteção.</p>
-        <p>A família questiona se esses cuidados foram observados no caso de Anna Júlia e defende que a atuação das instituições envolvidas seja investigada. O que aconteceu precisa ser esclarecido. Nenhuma vítima deveria ter que enfrentar, além da violência sofrida, procedimentos que ampliem seu sofrimento.</p>
+        <p>A família questiona se esses cuidados foram observados no caso de Anna Júlia e defende que a atuação das instituições envolvidas seja investigada. O que aconteceu precisa ser esclarecido. Nenhuma mulher que procura a polícia deveria enfrentar procedimentos que ampliem seu sofrimento.</p>
       </div>
     </div>
   </div>
@@ -466,6 +436,7 @@ main,footer,.help-bar{position:relative;z-index:1}
           <li>Cada lembrança é lida pela família antes de aparecer no mural.</li>
           <li>Este é um espaço de memória e carinho: não publique nomes de envolvidos, acusações ou detalhes do caso.</li>
           <li>Envie apenas fotos que você mesmo tirou ou que tem permissão para compartilhar.</li>
+          <li>Fotos com outras pessoas só serão publicadas com a permissão delas. Se houver menor de idade, é necessária a permissão dos pais ou responsáveis.</li>
         </ul>
       </div>
     </div>
@@ -525,69 +496,24 @@ main,footer,.help-bar{position:relative;z-index:1}
   </div>
 </section>
 
-<!-- RELATO -->
-<section id="relato">
-  <div class="wrap">
-    <div class="report-card">
-      <div>
-        <span class="eyebrow">Canal sigiloso</span>
-        <h2>Você sabe de algo? <em>Conte para a família.</em></h2>
-        <p>Se você viveu algo parecido numa corrida por aplicativo em João Pessoa, ou tem informações sobre o caso, escreva aqui. A mensagem chega direto para a família. <strong>Não pedimos nome nem e-mail</strong>, e nada segue para a advogada(o) ou as autoridades sem a sua autorização.</p>
-        <ul class="tips">
-          <li><strong>O que pode ajudar</strong><br>Data, horário, local, aplicativo, placa ou modelo do carro e o que aconteceu. Conte só o que se sentir à vontade.</li>
-          <li><strong>Canais oficiais anônimos</strong><br><a href="tel:180">Ligue 180</a> e <a href="tel:100">Disque 100</a>, 24h. Esta página não substitui a polícia.</li>
-        </ul>
-      </div>
-      <form class="report-form" id="reportForm" method="POST" novalidate>
-        <input type="hidden" name="_subject" value="Novo relato - Justiça por Anna Júlia">
-        <input type="hidden" name="_template" value="table">
-        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
-        <label>Seu relato <span>obrigatório</span>
-          <textarea name="relato" rows="6" required placeholder="Escreva com suas palavras. Não precisa se identificar."></textarea></label>
-        <div class="row2">
-          <label>Quando aconteceu <span>opcional</span><input name="quando" type="text" placeholder="Ex.: março de 2026, à noite"></label>
-          <label>Placa ou carro <span>opcional</span><input name="veiculo" type="text" placeholder="Ex.: sedan prata, final 4"></label>
-        </div>
-        <label>Como falar com você <span>opcional</span>
-          <input name="contato" type="text" placeholder="Deixe em branco para continuar anônima(o)"></label>
-        <label class="check"><input type="checkbox" name="autoriza_encaminhar" value="sim"> Autorizo a família a encaminhar este relato à advogada(o) e às autoridades.</label>
-        <button class="btn btn-light" type="submit" id="sendBtn">Enviar relato com sigilo</button>
-        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
-      </form>
-    </div>
-  </div>
-</section>
-
-<!-- APOIAR + IMPRENSA -->
+<!-- APOIAR -->
 <section id="apoiar" style="padding-top:24px">
   <div class="wrap support">
     <div>
       <span class="eyebrow">Apoiar</span>
       <h2>Como você <em>pode ajudar</em></h2>
       <p>Compartilhe esta página com cuidado e respeito à família. Ao falar do caso, prefira lembrar quem Anna Júlia era e evite divulgar detalhes, imagens ou nomes que não constem aqui.</p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px">
+      <div class="support-actions">
         <button class="btn btn-plum" onclick="share()">Compartilhar</button>
-      </div>
-      <a class="whatsapp-group" href="https://chat.whatsapp.com/KtymdZj9Ea6KAwbNmbRk9B" target="_blank" rel="noopener noreferrer" aria-label="Entrar no grupo de mobilização no WhatsApp">
+        <a class="whatsapp-group" href="https://chat.whatsapp.com/KtymdZj9Ea6KAwbNmbRk9B" target="_blank" rel="noopener noreferrer" aria-label="Entrar no grupo de mobilização no WhatsApp">
         <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.02 3.2A12.72 12.72 0 0 0 5.08 22.42L3.3 28.9l6.63-1.74A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.94 0-3.84-.52-5.5-1.5l-.4-.24-3.94 1.03 1.05-3.84-.26-.4a10.35 10.35 0 1 1 9.05 4.95Zm5.68-7.75c-.31-.16-1.85-.91-2.14-1.01-.29-.11-.5-.16-.71.16-.21.31-.81 1.01-.99 1.22-.18.21-.37.24-.68.08-.31-.16-1.31-.48-2.5-1.53-.92-.82-1.54-1.84-1.72-2.15-.18-.31-.02-.48.14-.64.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.71-.97-2.34-.25-.61-.51-.53-.71-.54h-.61c-.21 0-.55.08-.84.39-.29.31-1.1 1.07-1.1 2.61s1.13 3.03 1.29 3.24c.16.21 2.22 3.39 5.38 4.75.75.32 1.33.52 1.78.66.75.24 1.43.21 1.97.13.6-.09 1.85-.76 2.11-1.49.26-.73.26-1.36.18-1.49-.08-.13-.29-.21-.6-.37Z"/></svg>
         <span>Entre no grupo de mobilização no WhatsApp</span>
-      </a>
-      <a class="instagram-profile" href="https://www.instagram.com/justicaporannajulia/" target="_blank" rel="noopener noreferrer" aria-label="Acessar o Instagram Justiça por Anna Júlia">
+        </a>
+        <a class="instagram-profile" href="https://www.instagram.com/justicaporannajulia/" target="_blank" rel="noopener noreferrer" aria-label="Acessar o Instagram Justiça por Anna Júlia">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
         <span>Acompanhe no Instagram</span>
-      </a>
-    </div>
-    <div>
-      <span class="eyebrow">Na imprensa</span>
-      <ul class="press">
-        <li><a href="https://paraibaja.com.br/encontrada-morta-denuncia-estupro" target="_blank" rel="noopener">Polícia Civil investiga a denúncia <span>Paraíba Já ↗</span></a></li>
-        <li><a href="https://parlamentopb.com.br/jovem-que-denunciou-estupro-em-carro-de-aplicativo-e-encontrada-morta-motorista-apontado-pela-familia-nao-foi-preso" target="_blank" rel="noopener">O relato da família <span>Parlamento PB ↗</span></a></li>
-        <li><a href="https://www.pbagora.com.br/noticia/policial/dias-apos-denunciar-estupro-jovem-de-19-anos-e-encontrada-morta-no-patio-do-predio-onde-morava-em-jp/" target="_blank" rel="noopener">Cobertura do caso <span>PB Agora ↗</span></a></li>
-        <li><a href="https://www.maispb.com.br/913300/quinze-dias-apos-denunciar-estupro-jovem-aparece-morta-no-patio-de-predio-onde-morava.html" target="_blank" rel="noopener">Cobertura do caso <span>MaisPB ↗</span></a></li>
-        <li><a href="https://www.polemicaparaiba.com.br/na-rota-da-justica/jovem-que-denunciou-estupro-em-carro-de-aplicativo-e-encontrada-morta-no-jardim-luna/" target="_blank" rel="noopener">Cobertura do caso <span>Polêmica Paraíba ↗</span></a></li>
-        <li><a href="https://cast360.com.br/?p=4799" target="_blank" rel="noopener">Reportagem com a família <span>Cast 360 ↗</span></a></li>
-        <li><a href="https://www.instagram.com/p/DgmpjgXhgd_/" target="_blank" rel="noopener">Publicação sobre o caso <span>Instagram ↗</span></a></li>
-      </ul>
+        </a>
+      </div>
     </div>
   </div>
 </section>
@@ -622,7 +548,8 @@ main,footer,.help-bar{position:relative;z-index:1}
 <path pathLength="1" class="draw" d="M200 200 C210 170 232 150 262 146"/><circle pathLength="1" class="draw" cx="262" cy="146" r="9"/><circle pathLength="1" class="draw" cx="262" cy="146" r="16"/><path pathLength="1" class="draw" d="M226 168 C238 160 250 162 258 170 C246 176 234 176 226 168Z"/></g></svg>
   <svg class="rib" viewBox="0 0 64 100" aria-hidden="true"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3a5c0"/><stop offset="1" stop-color="#6a3d8f"/></linearGradient></defs><path fill="url(#g2)" fill-rule="evenodd" d="M32 3C21.5 3 15 10.6 15 20.2c0 7.3 3.9 14.9 8.6 22.4L8 79.5l9.6 14.5L32 65.2 46.4 94 56 79.5 40.4 42.6c4.7-7.5 8.6-15.1 8.6-22.4C49 10.6 42.5 3 32 3Zm0 9.2c4.7 0 7.4 3.4 7.4 8.2 0 4.6-2.6 10.1-7.4 17.2-4.8-7.1-7.4-12.6-7.4-17.2 0-4.8 2.7-8.2 7.4-8.2Z"/><path fill="#fff" fill-opacity=".18" d="M32 65.2 23.6 42.6c2.6 4.1 5.5 8.2 8.4 12.3 2.9-4.1 5.8-8.2 8.4-12.3Z"/></svg>
   <p class="big">Anna Júlia, <em>presente.</em></p>
-  <p>Página mantida pela família, que acompanha o caso com respeito às instituições e confiança na Justiça. Os relatos enviados são lidos somente pela família.</p>
+  <p>Página mantida pela família, que acompanha o caso com respeito às instituições e confiança na Justiça.</p>
+  <p class="footer-contact" style="margin:18px auto 0;">Contato: <a href="mailto:isisdossantossilva.is@gmail.com" style="color:#eac2d3;">isisdossantossilva.is@gmail.com</a></p>
 </footer>
 
 <button class="exit" onclick="quickExit()" aria-label="Sair rapidamente deste site"><i></i>Sair rápido <small>Esc</small></button>
@@ -649,9 +576,6 @@ main,footer,.help-bar{position:relative;z-index:1}
 <script>
   // ===== EDITE AQUI =====
   const CONFIG = {
-    // Caixa que recebe os relatos. Depois da ativação, troque pelo código
-    // aleatório que o FormSubmit enviar, para o e-mail não aparecer no código da página.
-    relatosPara: "isisdossantossilva.is@gmail.com",
     muralLink:  "https://padlet.com/isisdossantossilvais/lembrancas-de-anna-julia-s0268fa5oho5qh7ucj8i",
     muralEmbed: "https://padlet.com/embed/s0268fa5oho5qh7ucj8i",
     siteUrl:    ""    // endereço do site depois de publicado (ex.: https://justicaporannajulia.com.br)
@@ -659,7 +583,7 @@ main,footer,.help-bar{position:relative;z-index:1}
   document.querySelectorAll("[data-cfg]").forEach(el=>el.textContent=CONFIG[el.dataset.cfg]);
   // mural
   if (CONFIG.muralEmbed) document.getElementById("muralEmbed").innerHTML =
-    '<iframe src="'+CONFIG.muralEmbed+'" title="Mural de lembranças de Anna Júlia" loading="lazy" allow="camera;microphone;geolocation;display-capture;clipboard-write"></iframe>';
+    '<iframe src="'+CONFIG.muralEmbed+'" title="Mural de lembranças de Anna Júlia" loading="lazy"></iframe>';
   const mb=document.getElementById("muralBtn");
   if (CONFIG.muralLink) mb.href=CONFIG.muralLink; else { mb.href="#mural"; mb.removeAttribute("target"); }
   // agenda dos atos
@@ -670,25 +594,8 @@ main,footer,.help-bar{position:relative;z-index:1}
     2: ag("2º ato por Anna Júlia - Missa de 7º dia","20261212/20261213","Paróquia Santo Antônio de Lisboa, Av. Olinda, Tambaú, João Pessoa - PB","Sábado, 12 de dezembro, durante a missa de sétimo dia. Consulte a paróquia para o horário da celebração.")
   };
   document.querySelectorAll("[data-agenda]").forEach(a=>a.href=AG[a.dataset.agenda]);
-  document.getElementById("reportForm").action = "https://formsubmit.co/" + CONFIG.relatosPara;
 
   function toast(m){const t=document.getElementById("toast");t.textContent=m;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
-
-  // Envio do relato: vai direto para o e-mail da campanha, sem o visitante criar conta
-  const form=document.getElementById("reportForm"), msg=document.getElementById("formMsg"), btn=document.getElementById("sendBtn");
-  form.addEventListener("submit", async e=>{
-    e.preventDefault();
-    if(!form.relato.value.trim()){msg.textContent="Escreva o relato antes de enviar.";form.relato.focus();return}
-    const data=new FormData(form);
-    btn.disabled=true; msg.textContent="Enviando...";
-    try{
-      const r=await fetch("https://formsubmit.co/ajax/"+CONFIG.relatosPara,{method:"POST",headers:{Accept:"application/json"},body:data});
-      const j=await r.json();
-      if(String(j.success)==="true"){form.reset();msg.textContent="Relato enviado. Obrigada pela coragem. Se precisar de apoio agora, o CVV atende no 188."}
-      else throw new Error();
-    }catch{msg.textContent="Enviando por outra via..."; form.submit(); return}
-    btn.disabled=false;
-  });
 
   // ===== Compartilhar: menu próprio que funciona em qualquer aparelho =====
   function pageUrl(){
